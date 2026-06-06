@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "dt-money-react-native-frontend",
+    "slug": "dt-money-react-native-frontend",
+    "version": "1.0.0",
+    "scheme": "dtmoney",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.anonymous.dtmoneyreactnativefrontend"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
